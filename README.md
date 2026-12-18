@@ -5,7 +5,7 @@ Jogo de plataformas 3D em terceira pessoa, desenvolvido em **Unity 6** para a un
 Sobe 40 metros de plataformas suspensas, apanha as 8 gemas e encontra o tesouro escondido no topo, no menor tempo possível.
 
 - **Jogar:** [owenjin25.itch.io/rumoaotopo](https://owenjin25.itch.io/rumoaotopo)
-- **Trailer:** [YouTube]([link do trailer])
+- **Trailer:** [YouTube]([(https://youtu.be/kznUiIypePw)])
 
 ---
 
